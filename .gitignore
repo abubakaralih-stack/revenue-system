@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+dist/
+.vite/
+*.log
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Uploads
+backend/uploads/
+
+# Database files and backups
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.backup
+*.bak
+
+# Environment secrets
+.env.*
+!.env.example
+
+# Python cache
+.mypy_cache/
